@@ -74,7 +74,7 @@ The Looker Studio dashboard contains four sections:
 3. India Fitness Subscription & Pricing Insights
 4. India Fitness Conjoint & Choice Modelling
 
-Dashboard link: [Add published Looker Studio URL]
+Dashboard link: [https://datastudio.google.com/reporting/d6bca19e-7c86-4d70-8e60-4d0fc85fbcaa]
 
 ## Research Report
 
