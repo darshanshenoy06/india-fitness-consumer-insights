@@ -1,0 +1,10 @@
+profile_id,service_format,monthly_price_inr,coaching_type,access_flexibility
+P1,Gym only,499,Self-guided,Fixed schedule
+P2,Gym only,999,Group coaching,Flexible booking
+P3,Gym only,1499,Personal trainer,Anytime access
+P4,Hybrid,499,Group coaching,Anytime access
+P5,Hybrid,999,Personal trainer,Fixed schedule
+P6,Hybrid,1499,Self-guided,Flexible booking
+P7,App / home only,499,Personal trainer,Flexible booking
+P8,App / home only,999,Self-guided,Anytime access
+P9,App / home only,1499,Group coaching,Fixed schedule
